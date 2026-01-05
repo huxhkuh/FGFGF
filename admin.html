@@ -1,0 +1,74 @@
+diff --git a/admin.html b/admin.html
+new file mode 100644
+index 0000000000000000000000000000000000000000..7ddf10bc163785bcebad3e33b0af50e306f16170
+--- /dev/null
++++ b/admin.html
+@@ -0,0 +1,68 @@
++<!DOCTYPE html>
++<html lang="he" dir="rtl">
++<head>
++  <meta charset="UTF-8" />
++  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
++  <title>מסוף ניהול | Fino Blog</title>
++  <link rel="stylesheet" href="styles.css" />
++</head>
++<body class="admin-body">
++  <header class="admin-header">
++    <a href="index.html" class="logo">Fino</a>
++    <div class="admin-actions">
++      <button id="reset-posts" class="button ghost">אפס תוכן</button>
++      <a href="index.html" class="button secondary">חזרה לבלוג</a>
++    </div>
++  </header>
++
++  <main class="admin-layout">
++    <section class="admin-panel">
++      <h1>מסוף ניהול תוכן</h1>
++      <p>הוסף פוסט חדש עם תמונות, טבלאות ותוכן עשיר. המידע נשמר בדפדפן (LocalStorage).</p>
++
++      <form id="post-form" class="admin-form">
++        <label>
++          כותרת הפוסט
++          <input type="text" name="title" placeholder="כותרת מרכזית" required />
++        </label>
++        <label>
++          תקציר קצר
++          <input type="text" name="excerpt" placeholder="שורה קצרה להקדמה" required />
++        </label>
++        <label>
++          קטגוריה
++          <input type="text" name="category" placeholder="השקעות, נדל" required />
++        </label>
++        <label>
++          תמונת שער
++          <input type="file" name="image" accept="image/*" />
++          <span class="helper">התמונה נשמרת בבסיס64 כדי להופיע מיד בבלוג.</span>
++        </label>
++        <label>
++          תוכן (HTML)
++          <textarea name="content" rows="10" placeholder="ניתן להדביק טבלאות HTML או טקסט עשיר"></textarea>
++          <span class="helper">לדוגמה: <code>&lt;table&gt;...&lt;/table&gt;</code></span>
++        </label>
++        <button type="submit" class="button primary">הוסף פוסט</button>
++      </form>
++    </section>
++
++    <section class="admin-preview">
++      <h2>תצוגה מקדימה</h2>
++      <div id="preview" class="preview-card">
++        <p>כאן תראה תצוגה מקדימה של הפוסט האחרון שהוספת.</p>
++      </div>
++      <div class="card outline">
++        <h3>טיפים מהירים</h3>
++        <ul>
++          <li>ניתן להדביק טבלאות מוכנות מ-Excel/Sheets.</li>
++          <li>השתמש בתמונות ברזולוציה גבוהה לנראות מקצועית.</li>
++          <li>עדכן את התקציר כדי לשמור על עקביות.</li>
++        </ul>
++      </div>
++    </section>
++  </main>
++
++  <script src="admin.js"></script>
++</body>
++</html>
